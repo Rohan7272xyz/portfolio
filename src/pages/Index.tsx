@@ -56,13 +56,13 @@ const work: WorkItem[] = [
     ],
   },
   {
-    meta: "04 · Concluded",
+    meta: "04 · Launched",
     name: "CrossCheck AI",
     summary:
       "A product that ran the same question across multiple language models independently and surfaced agreement and disagreement, treating a single model's confident answer as a claim, not a verdict.",
     facts: [
       "The multi-model answer-and-verify core worked; payments and production infrastructure were operational; the product launched publicly.",
-      "Shut down after failing to validate distribution: a working product without a credible distribution advantage is not a viable business.",
+      "The lesson was distribution: a working product without a credible distribution advantage is not a viable business.",
     ],
   },
   {
